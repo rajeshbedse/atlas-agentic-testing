@@ -1,0 +1,30 @@
+{
+  "name": "atlas-agentic-testing",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:ui": "playwright test --project=chromium",
+    "test:api": "playwright test --project=api",
+    "test:list": "playwright test --list",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1",
+    "@types/node": "^22.0.0",
+    "typescript": "~5.9.3",
+    "dotenv": "^17.2.3",
+    "zod": "^4.1.12",
+    "eslint": "^9.39.1",
+    "typescript-eslint": "^8.46.3",
+    "prettier": "^3.6.2"
+  }
+}

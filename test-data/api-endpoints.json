@@ -1,0 +1,9 @@
+{
+  "publicServices": [
+    {
+      "id": "TC-DEMO-002",
+      "path": "services/bank/locations",
+      "expectedStatus": 200
+    }
+  ]
+}
