@@ -2,7 +2,7 @@
   "publicServices": [
     {
       "id": "TC-DEMO-002",
-      "path": "services/bank/locations",
+      "path": "services/bank/openapi.json",
       "expectedStatus": 200
     }
   ]

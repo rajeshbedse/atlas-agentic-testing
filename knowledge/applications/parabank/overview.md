@@ -1,3 +1,3 @@
 # ParaBank pilot
 Public demo: https://parabank.parasoft.com/parabank/
-Scope: read-only login form and public API smoke checks. No account creation, transactions or real customer data. Candidate UI controls and locations API endpoint are provisional until live validation. Record verification evidence before marking knowledge verified.
+Scope: read-only login form and public OpenAPI contract smoke checks. No account creation, transactions or real customer data. Login controls passed Chromium, Firefox and WebKit in CI run 2. The original locations endpoint returned 404 and is replaced by the documented OpenAPI endpoint https://parabank.parasoft.com/parabank/services/bank/openapi.json (source: https://parabank.parasoft.com/parabank/services). Live validation of the replacement is pending. This is contract availability coverage, not business transaction coverage.
